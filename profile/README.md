@@ -1,4 +1,9 @@
-# We ♥ Linux
+# Emma Desktop System
+
+![Emma Desktop System](./assets/emma-banner.svg)
+
+
+## We ♥ Linux & BSD
 
 EmmaLinux is a AlmaLinux fork with EPEL integration and support KDE and GNOME desktop environments.
 
