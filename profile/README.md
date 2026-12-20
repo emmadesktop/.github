@@ -32,3 +32,7 @@ Choosing Apple Swift as the primary language for the entire environment serves c
 <!--
 ![We ♥ Linux & BSD](./assets/welove.webp)
 -->
+
+![Desktop 1](../desktop-1.png)
+
+![Destktop 2](../desktop-2.png)
